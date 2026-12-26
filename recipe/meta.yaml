@@ -3,7 +3,7 @@
 
 package:
   name: r-correlation
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 00cbc42d2310b5941a362feb7e81fb8f67d1e9548a5877117f798d67b867aad4
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
